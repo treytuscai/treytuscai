@@ -4,7 +4,7 @@
 [![Portfolio](https://img.shields.io/badge/Portfolio-treytuscai.github.io-informational?style=flat&logo=github)](http://treytuscai.github.io)
 [![Lab](https://img.shields.io/badge/Lab-Augmented%20Perception%20Lab-6f42c1?style=flat&logo=github)](https://github.com/Augmented-Perception-Lab)
 
-**Incoming FDIE @ Palantir**
+**Incoming FDIE @ Palantir**  
 **MHCI '26 @ Carnegie Mellon University**  
 **CS-AI '25 (Honors) @ Colby College**  
 **Researcher | iOS & AI Developer | UI/UX Enthusiast**
