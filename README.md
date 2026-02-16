@@ -4,6 +4,7 @@
 [![Portfolio](https://img.shields.io/badge/Portfolio-treytuscai.github.io-informational?style=flat&logo=github)](http://treytuscai.github.io)
 [![Lab](https://img.shields.io/badge/Lab-Augmented%20Perception%20Lab-6f42c1?style=flat&logo=github)](https://github.com/Augmented-Perception-Lab)
 
+**Incoming FDIE @ Palantir**
 **MHCI '26 @ Carnegie Mellon University**  
 **CS-AI '25 (Honors) @ Colby College**  
 **Researcher | iOS & AI Developer | UI/UX Enthusiast**
@@ -12,7 +13,7 @@
 
 ## About Me
 
-I’m a **Master’s student in Human-Computer Interaction** at Carnegie Mellon University and an **Honors graduate in Computer Science-Artificial Intelligence** from Colby College.
+I’m **Honors graduate in Computer Science-Artificial Intelligence** from Colby College and a **Master’s student in Human-Computer Interaction** at Carnegie Mellon University.
 My work bridges **HCI research**, **machine learning engineering**, and **mobile development**. I thrive at the intersection of **research** and **production code**, and I’m passionate about building **AI-powered, user-centered products**.
 
 Most recently interned as a **Mobile App Framework Developer** at **CBA**, building scalable, user-focused mobile infrastructure.
