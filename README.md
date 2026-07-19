@@ -18,7 +18,7 @@ Honors CS-AI grad from Colby College, now a Master's student in HCI at Carnegie 
 ## Featured Project
 
 ### [Bracer XR](https://github.com/treytuscai/bracer-xr) — a touchscreen on your skin
-Real-time forearm reconstruction for on-skin AR UI, running standalone on a Meta Quest 3. Turns the headset's raw depth into a live 3D surface through a GPU + Burst pipeline, holds 72fps on-device, and lets you tap a UI rendered on your actual arm. Built in Unity for the Ink & Interface study at CMU (sponsored by Arm, advised by Chris Harrison). Open source, Apache-2.0.
+Real-time forearm reconstruction for on-skin AR UI, running standalone on a Meta Quest 3. Turns the headset's raw depth into a live 3D surface through a GPU + Burst pipeline, holds 72fps on-device, and lets you tap a UI rendered on your actual arm. Built in Unity, open source, Apache-2.0.
 
 `Unity` `C#` `Compute Shaders` `Burst/Jobs` `Meta Quest 3` `Depth Reconstruction`
 
