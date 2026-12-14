@@ -11,7 +11,7 @@
 
 ## About Me
 
-FDIE @ Palantir, Master's in HCI @ Carnegie Mellon, CS-AI @ Colby College. I work across HCI research and production code, from eye-tracking studies to shipped iOS apps to real-time XR systems.
+I work across HCI research and production code, from eye-tracking studies to shipped iOS apps to real-time XR systems.
 
 ---
 
