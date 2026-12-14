@@ -27,9 +27,3 @@ Real-time forearm reconstruction for on-skin AR UI, running standalone on a Meta
 ## Publications
 
 **Trey Tuscai** and Naser Al Madi. *What is the Optimal Radial Interface for Eye-Movement Authentication on a Smartphone?* In **ETRA '25**, Tokyo, Japan. ACM, 2025. [doi.org/10.1145/3715669.3726820](https://doi.org/10.1145/3715669.3726820)
-
----
-
-## Connect
-
-- ttuscai22@icloud.com
