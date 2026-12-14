@@ -3,15 +3,15 @@
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Trey%20Tuscai-blue?style=flat&logo=linkedin)](https://www.linkedin.com/in/trey-tuscai)
 [![Portfolio](https://img.shields.io/badge/Portfolio-treytuscai.github.io-informational?style=flat&logo=github)](http://treytuscai.github.io/my-portfolio/)
 
-**Incoming FDIE @ Palantir**  
+**FDIE @ Palantir**  
 **MHCI '26 @ Carnegie Mellon University**  
-**CS-AI '25 (Honors) @ Colby College**
+**CS-AI '25 @ Colby College**
 
 ---
 
 ## About Me
 
-Honors CS-AI grad from Colby College, now a Master's student in HCI at Carnegie Mellon. I work across HCI research and production code, from eye-tracking studies to shipped iOS apps to real-time XR systems.
+FDIE @ Palantir, Master's in HCI @ Carnegie Mellon, CS-AI @ Colby College. I work across HCI research and production code, from eye-tracking studies to shipped iOS apps to real-time XR systems.
 
 ---
 
